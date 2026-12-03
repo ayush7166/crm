@@ -1,0 +1,22 @@
+{
+  "name": "real-estate-crm",
+  "version": "1.0.0",
+  "description": "A professional, full-stack Lead Management CRM for real estate teams, built with React, Node.js, Express, MongoDB, Redis, and Docker. Manage leads from first contact through closed deals with structured tracking, analytics, and team collaboration.",
+  "homepage": "https://github.com/ankush26/real-estate-crm#readme",
+  "bugs": {
+    "url": "https://github.com/ankush26/real-estate-crm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankush26/real-estate-crm.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node scripts/seed-admin.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+}
+}
